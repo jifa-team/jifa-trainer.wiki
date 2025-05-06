@@ -1,4 +1,4 @@
-## commit 1982e43
+## 🛠️ commit 1982e43
 
 Foi feito o clone do repositório [Exemplo-Integra-o-Simples-KNN](https://github.com/adriell85/Exemplo-Integra-o-Simples-KNN) do tutor da disciplina [adriell85](https://github.com/adriell85)
 
