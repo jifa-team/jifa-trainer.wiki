@@ -1,4 +1,4 @@
-## commit 7417bf5
+## 🏠 commit 7417bf5
 
 Aqui foi adicionada uma nova página inicial (Home) para o Jifa Trainer, explicando o propósito do projeto ao usuário de forma clara e convidativa.
 
