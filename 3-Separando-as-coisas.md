@@ -1,4 +1,4 @@
-## commit aec331c
+## 🧹 commit aec331c
 
 🔍 O que é o Jinja2?
 Jinja2 é um mecanismo que permite integrar variáveis e estruturas de controle (como if, for, etc.) diretamente em arquivos HTML. Assim, o servidor pode enviar informações ao front-end de maneira mais limpa e poderosa.
