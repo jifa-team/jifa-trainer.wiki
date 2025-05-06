@@ -1,4 +1,4 @@
-## commit 7724838
+## 🔌 commit 7724838
 
 Essa etapa foi essencial para a escalabilidade do sistema. O código do backend foi refatorado para suportar múltiplos modelos de aprendizagem de máquina, de forma independente.
 
